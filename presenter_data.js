@@ -599,10 +599,10 @@ window.__TW_SCRIPT = {
   },
   {
    "n": 16,
-   "title": "NASA-TLX y tiempos",
+   "title": "NASA-TLX",
    "start": 985,
    "end": 1070,
-   "steps": 5,
+   "steps": 4,
    "screen": "",
    "segments": [
     {
@@ -627,20 +627,15 @@ window.__TW_SCRIPT = {
     },
     {
      "k": 4,
-     "label": "tiempos",
-     "html": "¿Recuerdan el motor del principio? Ubicarlo tomó 5,75 segundos en 3D y 13 en 2D. Sumando las tres tareas cronometradas, 20,58 segundos contra 54."
-    },
-    {
-     "k": 5,
      "label": "Cómo se calcula",
-     "html": "Cómo funciona NASA-TLX. La persona califica de 0 a 100 seis aspectos de la tarea: exigencia mental, exigencia física, prisa, qué tan bien le fue, esfuerzo y frustración. La versión original además compara esos aspectos de a pares para darles pesos. La versión <b>Raw</b>, la que usé, se salta ese paso y promedia los seis. Un detalle: en desempeño, 0 significa que le fue perfecto. Está al revés a propósito, para que en las seis escalas más alto sea siempre más carga y el promedio tenga sentido.\n\nEn esta muestra, el 3D se asoció con menos carga y menos tiempo. Es una observación descriptiva, sin pretensión causal. <span class=\"cue\">mirar jurado</span>"
+     "html": "Cómo funciona NASA-TLX. La persona califica de 0 a 100 seis aspectos de la tarea: exigencia mental, exigencia física, prisa, qué tan bien le fue, esfuerzo y frustración. La versión original además compara esos aspectos de a pares para darles pesos. La versión <b>Raw</b>, la que usé, se salta ese paso y promedia los seis. Un detalle: en desempeño, 0 significa que le fue perfecto. Está al revés a propósito, para que en las seis escalas más alto sea siempre más carga y el promedio tenga sentido.\n\nEn esta muestra, el 3D se asoció con menos carga. Es una observación descriptiva, sin pretensión causal. <span class=\"cue\">mirar jurado</span>"
     }
    ],
    "transition": "Los números dicen qué pasó. Lo que dijeron las personas ayuda a entender por qué.",
    "contingency": "",
    "procedure": [],
-   "avoid": "\"NASA-TLX mide aprendizaje\" · \"T4 también se cronometró\" · \"el 3D redujo la carga\" como causa",
-   "key": "NASA-TLX 8,69 vs 19,89, menor en los 12. Motor 5,75 vs 13 s; T1–T3 20,58 vs 54 s. Seis escalas promediadas; Raw = sin pesos; desempeño al revés."
+   "avoid": "\"NASA-TLX mide aprendizaje\" · \"el 3D redujo la carga\" como causa",
+   "key": "NASA-TLX 8,69 vs 19,89, menor en los 12. Seis escalas promediadas; Raw = sin pesos; desempeño al revés."
   },
   {
    "n": 17,
@@ -698,14 +693,14 @@ window.__TW_SCRIPT = {
     {
      "k": 2,
      "label": "Lo que no debe afirmarse",
-     "html": "Y hay cuatro cosas que no afirmo. Que el 3D tenga más éxito: las 96 tareas se completaron en las dos condiciones. Eso se llama <b>efecto techo</b>. Cuando todos completan todo, el éxito deja de distinguir, y la diferencia aparece en el tiempo y el esfuerzo. Tampoco afirmo que esto se generalice, ni a otros drones ni a toda la población: doce personas alcanzan para aprender del prototipo, no para hablar de toda la población. Ni que funcione igual en cualquier celular. Ni que Thermal sirva para diagnosticar. <span class=\"cue\">mirar jurado</span>"
+     "html": "Y hay cuatro cosas que no afirmo. Que el 3D tenga más éxito: las 96 tareas se completaron en las dos condiciones. Eso se llama <b>efecto techo</b>. Cuando todos completan todo, el éxito deja de distinguir, y la diferencia aparece en el esfuerzo. Tampoco afirmo que esto se generalice, ni a otros drones ni a toda la población: doce personas alcanzan para aprender del prototipo, no para hablar de toda la población. Ni que funcione igual en cualquier celular. Ni que Thermal sirva para diagnosticar. <span class=\"cue\">mirar jurado</span>"
     }
    ],
    "transition": "Con eso, las conclusiones por objetivo.",
    "contingency": "",
    "procedure": [],
    "avoid": "\"el efecto techo invalida los resultados\" · \"n = 12 prueba todo\" · \"n = 12 no prueba nada\"",
-   "key": "Sí: menos tiempo, menos carga, SUS alto. No: éxito (96/96, efecto techo), generalizar (un dron, 12 personas), cualquier celular, Thermal para diagnosticar."
+   "key": "Sí: menos carga, SUS alto. No: éxito (96/96, efecto techo), generalizar (un dron, 12 personas), cualquier celular, Thermal para diagnosticar."
   },
   {
    "n": 19,
@@ -738,7 +733,7 @@ window.__TW_SCRIPT = {
     {
      "k": 4,
      "label": "OE4",
-     "html": "La evaluación. Usabilidad de 91,88. Carga percibida de 8,69 en 3D contra 19,89 en 2D. Tareas más rápidas en 3D. Y los comentarios explican por qué.\n\nEntonces, respondiendo la pregunta: en esta muestra, el visor 3D se asoció con menos tiempo y menos carga, y es viable en el navegador, con límites en los celulares más modestos. <span class=\"cue\">mirar jurado</span>\n\nLo que deja este trabajo es un camino documentado para llevar un CAD a la web sin perder sus piezas, una evaluación que cruza cinco fuentes y un hardware complejo que cualquiera puede explorar desde un enlace."
+     "html": "La evaluación. Usabilidad de 91,88. Carga percibida de 8,69 en 3D contra 19,89 en 2D. Y los comentarios explican por qué.\n\nEntonces, respondiendo la pregunta: en esta muestra, el visor 3D se asoció con menos carga, y es viable en el navegador, con límites en los celulares más modestos. <span class=\"cue\">mirar jurado</span>\n\nLo que deja este trabajo es un camino documentado para llevar un CAD a la web sin perder sus piezas, una evaluación que cruza cinco fuentes y un hardware complejo que cualquiera puede explorar desde un enlace."
     }
    ],
    "transition": "Y lo que sigue.",
